@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Datenschutzerklärung – Beach Tracker</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 2rem 1.5rem;
+      color: #1a1a1a;
+      line-height: 1.7;
+      font-size: 16px;
+    }
+    h1 { font-size: 1.8rem; margin-bottom: 0.25rem; }
+    h2 { font-size: 1.2rem; margin-top: 2rem; border-bottom: 1px solid #e0e0e0; padding-bottom: 0.4rem; }
+    p, li { margin: 0.6rem 0; }
+    ul { padding-left: 1.4rem; }
+    a { color: #0284c7; }
+    .meta { color: #555; font-size: 0.9rem; margin-bottom: 2rem; }
+  </style>
+</head>
+<body>
+
+<h1>Datenschutzerklärung</h1>
+<p class="meta">App: <strong>Beach Tracker — Volleyball</strong><br>
+Stand: April 2026<br>
+Kontakt: <a href="mailto:alexander.hiller@team.blue">alexander.hiller@team.blue</a></p>
+
+<h2>1. Überblick</h2>
+<p>
+  Beach Tracker ist eine Offline-First-App zur Verfolgung von Beach-Volleyball-Matches im 2v2-Format.
+  Die App wurde mit dem Grundsatz entwickelt, so wenige Daten wie möglich zu erheben.
+  Nahezu alle Daten bleiben ausschließlich auf deinem Gerät.
+</p>
+
+<h2>2. Erhobene Daten und Verwendungszweck</h2>
+
+<h3>2.1 Lokal gespeicherte Daten (verbleiben auf dem Gerät)</h3>
+<ul>
+  <li><strong>Spielerpool:</strong> Namen, Nummern und Rollen der von dir eingetragenen Spieler. Diese Daten werden ausschließlich lokal im Browser-Speicher (IndexedDB / localStorage) des Geräts abgelegt.</li>
+  <li><strong>Match-Daten:</strong> Aufstellungen, Punktestände, Aktionen und Match-Ergebnisse. Alles lokal, keine Übertragung an Server.</li>
+  <li><strong>Spielplan:</strong> Eingetragene Termine und Turnierdaten. Lokal gespeichert.</li>
+  <li><strong>Match-Videos:</strong> Aufnahmen werden im App-eigenen Speicher (IndexedDB) abgelegt. Videos verlassen dein Gerät ausschließlich dann, wenn du die Teilen-Funktion des Betriebssystems aktiv aufrufst.</li>
+</ul>
+
+<h3>2.2 Spracherkennung (Voice-Eingabe, optional)</h3>
+<p>
+  Die App bietet eine optionale Voice-Eingabe zur schnellen Spielerfassung.
+  Dabei wird die <strong>Web Speech API</strong> des Betriebssystems genutzt, die von Google bereitgestellt wird.
+</p>
+<ul>
+  <li>Wenn du Voice-Eingabe aktivierst, wird kurzes Audio (deine gesprochenen Befehle) an Google-Server zur Erkennung übertragen.</li>
+  <li>Beach Tracker selbst speichert <strong>keine Audio-Aufnahmen</strong>.</li>
+  <li>Nur das erkannte Textergebnis wird lokal verarbeitet.</li>
+  <li>Voice-Eingabe ist standardmäßig deaktiviert und wird erst auf ausdrückliche Zustimmung hin aktiviert.</li>
+  <li>Die Sprachverarbeitung durch Google unterliegt den <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Datenschutzrichtlinien von Google</a>.</li>
+</ul>
+
+<h3>2.3 Kamera</h3>
+<p>
+  Die App fordert optional Kamera-Zugriff an, um Match-Videos aufzuzeichnen.
+  Videos werden lokal gespeichert (siehe 2.1) und nur auf aktive Nutzerhandlung hin geteilt.
+</p>
+
+<h2>3. Was wir NICHT tun</h2>
+<ul>
+  <li>Kein Nutzerkonto, keine Registrierung erforderlich.</li>
+  <li>Keine Cloud-Synchronisierung — alle Daten bleiben auf dem Gerät.</li>
+  <li>Kein Analytics, kein Tracking, keine Werbung.</li>
+  <li>Keine Weitergabe von Daten an Dritte (außer Audio via Web Speech API, wie oben beschrieben).</li>
+  <li>Keine Erhebung von Standortdaten.</li>
+  <li>Keine Push-Benachrichtigungen via externe Server.</li>
+</ul>
+
+<h2>4. Datenspeicherung und -löschung</h2>
+<p>
+  Alle Daten liegen im lokalen App-Speicher des Geräts. Du kannst jederzeit über
+  <em>Einstellungen → Alle Daten löschen</em> sämtliche gespeicherten Daten entfernen.
+  Alternativ löscht das Deinstallieren der App alle App-Daten.
+</p>
+<p>
+  <strong>Hinweis:</strong> Es gibt keine automatische Cloud-Sicherung. Wenn du das Gerät verlierst oder die App deinstallierst,
+  ohne vorher ein Backup erstellt zu haben, sind die Daten nicht wiederherstellbar.
+  Nutze regelmäßig die Export-Funktion (JSON-Backup) als Sicherheitsnetz.
+</p>
+
+<h2>5. Berechtigungen der App</h2>
+
+<table style="border-collapse:collapse; width:100%; margin-top:0.5rem;">
+  <thead>
+    <tr style="background:#f5f5f5;">
+      <th style="text-align:left; padding:8px; border:1px solid #ddd;">Berechtigung</th>
+      <th style="text-align:left; padding:8px; border:1px solid #ddd;">Zweck</th>
+      <th style="text-align:left; padding:8px; border:1px solid #ddd;">Pflicht?</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="padding:8px; border:1px solid #ddd;">INTERNET</td>
+      <td style="padding:8px; border:1px solid #ddd;">Web Speech API (Spracherkennung), falls aktiviert</td>
+      <td style="padding:8px; border:1px solid #ddd;">Nein (nur bei Voice-Eingabe)</td>
+    </tr>
+    <tr>
+      <td style="padding:8px; border:1px solid #ddd;">CAMERA</td>
+      <td style="padding:8px; border:1px solid #ddd;">Match-Video aufnehmen</td>
+      <td style="padding:8px; border:1px solid #ddd;">Nein (optional)</td>
+    </tr>
+    <tr>
+      <td style="padding:8px; border:1px solid #ddd;">RECORD_AUDIO</td>
+      <td style="padding:8px; border:1px solid #ddd;">Voice-Eingabe und Ton bei Match-Video</td>
+      <td style="padding:8px; border:1px solid #ddd;">Nein (optional)</td>
+    </tr>
+    <tr>
+      <td style="padding:8px; border:1px solid #ddd;">MODIFY_AUDIO_SETTINGS</td>
+      <td style="padding:8px; border:1px solid #ddd;">Audio-Routing für Aufnahme</td>
+      <td style="padding:8px; border:1px solid #ddd;">Nein (optional)</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2>6. Kinder und Jugendliche</h2>
+<p>
+  Die App richtet sich an Personen ab 13 Jahren (bedingt durch die Mikrofon-Berechtigung).
+  Die App sammelt keine personenbezogenen Daten und ist für den Einsatz mit Minderjährigen geeignet,
+  sofern Coaches und Eltern die Datenschutzinformation kennen.
+</p>
+
+<h2>7. Kontakt</h2>
+<p>
+  Bei Fragen zur Datenschutzerklärung oder zur Datenverarbeitung:<br>
+  <a href="mailto:alexander.hiller@team.blue">alexander.hiller@team.blue</a>
+</p>
+
+<h2>8. Änderungen dieser Erklärung</h2>
+<p>
+  Wesentliche Änderungen an dieser Datenschutzerklärung werden durch eine neue Version der App kommuniziert.
+  Die jeweils aktuelle Version ist immer unter
+  <a href="https://nodogz902-collab.github.io/beach-tracker-policy/">https://nodogz902-collab.github.io/beach-tracker-policy/</a>
+  abrufbar.
+</p>
+
+</body>
+</html>
